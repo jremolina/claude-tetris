@@ -90,6 +90,15 @@ jobs:
             - No inventes causas. Si el código no respalda una hipótesis, dilo y
               pon en "preguntas" la información que falta.
             - No modifiques archivos ni implementes la solución.
+
+            Formato: el diagnóstico se publica como comentario en el issue, así que
+            escribe los textos en Markdown que GitHub pueda interpretar (GitHub
+            Flavored Markdown).
+            - Usa `código en línea` para nombres de funciones, variables y archivos,
+              y bloques con ``` para fragmentos de varias líneas.
+            - No pongas títulos, viñetas, numeración ni casillas al inicio de los
+              textos: la plantilla del comentario ya los agrega.
+            - En "ruta" escribe solo la ruta, sin comillas invertidas.
           claude_args: |
             --max-turns 30
             --allowedTools "Read,Grep,Glob"
